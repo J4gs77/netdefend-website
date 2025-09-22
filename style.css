@@ -1,0 +1,108 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    /* This is the dark green background from before */
+    background: linear-gradient(135deg, #2a5a3b, #1e3c28);
+    color: #fff;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section {
+    padding: 60px 20px;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.checker-container {
+    background-color: #fff;
+    color: #333;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+#checkBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+#checkBtn:hover {
+    background-color: #218838;
+}
+
+.features-section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.feature-item p {
+    color: #ccc;
+}
+
+/* --- (All other styles, including the ripple animation, remain the same) --- */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+#urlInput {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+#result-container {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#result-text {
+    font-weight: bold;
+    font-size: 18px;
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+.feature-item h4 {
+    margin-top: 0;
+}
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(0);
+    animation: ripple-effect 0.6s linear;
+    pointer-events: none;
+}
+@keyframes ripple-effect {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}

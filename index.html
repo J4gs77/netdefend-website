@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetDefend URL Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero-section">
+        <h1>NetDefend</h1>
+    </div>
+
+    <div class="checker-container">
+        <h2>Phishing URL Checker</h2>
+        <p>Enter any URL below to check if it's a potential threat.</p>
+        <div class="input-area">
+            <input type="text" id="urlInput" placeholder="https://example.com">
+            <button id="checkBtn">Check URL</button>
+        </div>
+        <div id="result-container">
+            <p id="result-text"></p>
+        </div>
+    </div>
+
+    <div class="features-section">
+        <h3>How It Works</h3>
+        <div class="features-grid">
+            <div class="feature-item">
+                <h4>Google Safe Browsing API</h4>
+                <p>Checks the URL against Google's real-time database of malicious sites.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Kaggle Phishing Dataset</h4>
+                <p>Compares the domain against a large, pre-vetted list of known phishing domains.</p>
+            </div>
+            <div class="feature-item">
+                <h4>Heuristic Analysis</h4>
+                <p>Analyzes the URL structure for suspicious patterns commonly used in phishing attacks.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
